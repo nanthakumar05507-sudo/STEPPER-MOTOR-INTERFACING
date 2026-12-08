@@ -69,7 +69,8 @@ DATA:    DB 09H, 05H, 06H, 0AH ; Array of data (Clockwise)
             OAH, 06H, 05H, 09H ; Array of data (Anti-clockwise)
 ```
 ## OUTPUT OF THE PROGRAM:
-<img width="562" height="435" alt="image" src="https://github.com/user-attachments/assets/fcb823c1-84cf-46e8-b609-3cf7a8d3c341" />
+<img width="1599" height="899" alt="WhatsApp Image 2026-12-08 at 21 14 57" src="https://github.com/user-attachments/assets/72892e4d-5263-4faa-8dfe-26b230d3fbee" />
+
 
 ## RESULT
 Thus, the assembly language program for rotating the stepper motor in both clockwise and anticlockwise directions was written and verified.
